@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Hz. Muhammed (s.a.v.) – Hayatı</title>
+<meta name="claude:search" content="Hz. Muhammed’in (s.a.v.) doğumundan vefatına kadar hayatını 14 sayfada anlatan Türkçe siyer sitesi. Her sayfada Bedir, Uhud, Hendek gibi olayların butonları vardır; butona basınca kısa bir açıklama bulutu açılır. Sakin, yeşil ve altın tonlarında okunaklı bir tasarımdır.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f1e4;--card:#fffaf0;--ink:#2a2a22;--mut:#6b6757;--green:#1f6b4a;--gold:#b8892b;--cloud:#ffffff;--line:#e2d8bc}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14201a;--card:#1b2b23;--ink:#efe9d6;--mut:#a9ad9d;--green:#4fbf8a;--gold:#e0b255;--cloud:#243a2f;--line:#2f4a3c}}
+:root[data-theme="dark"]{--bg:#14201a;--card:#1b2b23;--ink:#efe9d6;--mut:#a9ad9d;--green:#4fbf8a;--gold:#e0b255;--cloud:#243a2f;--line:#2f4a3c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Lora,Georgia,serif}
+header{background:var(--green);color:#fff;text-align:center;padding:18px 12px 8px}
+header h1{font:600 clamp(20px,4vw,30px) Cinzel,Georgia,serif;margin:0;letter-spacing:1px}
+header small{opacity:.85}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:var(--green);position:sticky;top:0;z-index:5}
+nav a{color:#fff;text-decoration:none;white-space:nowrap;font-size:14px;padding:5px 12px;border-radius:99px;border:1px solid #ffffff55}
+nav a.on{background:var(--gold);border-color:var(--gold);color:#1b1b10}
+main{max-width:820px;margin:0 auto;padding:24px 16px 40px}
+h2{font:600 clamp(24px,5vw,34px) Cinzel,Georgia,serif;color:var(--green);margin:0 0 4px}
+.date{color:var(--gold);font-weight:600;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ev{font:inherit;font-size:16px;cursor:pointer;border:2px solid var(--gold);background:transparent;color:var(--ink);padding:8px 16px;border-radius:99px;transition:.2s}
+.ev:hover,.ev.on{background:var(--gold);color:#1b1b10}
+.cloud{position:relative;background:var(--cloud);border:2px solid var(--line);border-radius:40px;padding:20px 26px;margin:26px 0 8px;box-shadow:0 6px 18px #0002;animation:pop .35s ease}
+.cloud:before,.cloud:after{content:"";position:absolute;background:var(--cloud);border:2px solid var(--line);border-radius:50%}
+.cloud:before{width:22px;height:22px;top:-22px;left:46px}
+.cloud:after{width:12px;height:12px;top:-36px;left:34px}
+.cloud b{color:var(--green);display:block;margin-bottom:4px}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.92)}to{opacity:1;transform:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:18px}
+.grid a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;transition:.2s}
+.grid a:hover{border-color:var(--gold);transform:translateY(-3px)}
+.grid span{color:var(--gold);font-size:13px;display:block}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:30px}
+.pager a{color:#fff;background:var(--green);text-decoration:none;padding:9px 18px;border-radius:99px;font-size:15px}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:20px}
+</style>
+</head>
+<body>
+<header><h1>Hz. Muhammed (s.a.v.)</h1><small>Hayatı ve Siyeri · 14 Sayfa</small></header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<footer>Özet bilgilendirme amaçlıdır; ayrıntılar için siyer kaynaklarına bakınız. Allah’ın salât ve selâmı üzerine olsun.</footer>
+<script>
+const P=[
+{id:"anasayfa",t:"Hoş Geldiniz",d:"Âlemlere Rahmet",x:"Bu sitede Peygamber Efendimiz Hz. Muhammed’in (s.a.v.) doğumundan vefatına kadar olan hayatını 14 sayfada özet olarak okuyabilirsiniz. Sayfalardaki <b>altın renkli butonlara</b> basarsanız, o olayı kısaca anlatan bir bulut açılır. Aşağıdan veya üstteki menüden bir sayfa seçin.",e:[]},
+{id:"dogum",t:"Doğum ve Aile",d:"571 civarı · Mekke",x:"Hz. Muhammed, Fil Vakası’nın yaşandığı yıl, Rebiülevvel ayının 12. gecesi Mekke’de dünyaya geldi. Babası Abdullah, doğumundan önce vefat etmişti. Annesi Âmine, dedesi Abdülmuttalib’dir. Hâşimoğulları’ndan, Kureyş kabilesine mensuptu.",e:[["Fil Vakası","Yemen valisi Ebrehe, Kâbe’yi yıkmak için fillerle Mekke’ye yürüdü. Ordu, Allah’ın gönderdiği kuş sürüleriyle helâk oldu. Kur’an’da Fil Suresi bu olayı anlatır."],["Dedesi Abdülmuttalib","Mekke’nin saygın lideriydi. Torununa “Muhammed” (çok övülen) adını verdi. Zemzem kuyusunu yeniden açtırmasıyla da bilinir."]]},
+{id:"cocukluk",t:"Çocukluk Yılları",d:"571 – 583",x:"Âdet gereği süt annesi Halime’ye verildi ve ilk yıllarını çölde geçirdi. Altı yaşında annesi Âmine, Ebvâ’da vefat etti. Sekiz yaşında dedesi de vefat edince amcası Ebû Tâlib’in himayesine girdi. Çobanlık yaparak çalıştı.",e:[["Süt annesi Halime","Beni Sa’d kabilesinden Halime, yetim diye ilk başta almak istemediği bebeği sonunda aldı. Eve bereket geldiğini söyler. Muhammed (s.a.v.) iki yaşına kadar onun yanında kaldı."],["Bahîra ile karşılaşma","On iki yaşında amcasıyla Şam’a ticaret yolculuğuna çıktı. Rahip Bahîra, çocuğun ileride büyük bir peygamber olacağına dair işaretler gördüğünü söyledi ve onu korumalarını tavsiye etti."]]},
+{id:"genclik",t:"Gençlik ve Evlilik",d:"583 – 610",x:"Dürüstlüğü ve güvenilirliği ile “el-Emîn” lakabını aldı. Ticaretle uğraştı. Yirmi beş yaşında, zengin ve saygın tüccar Hz. Hatice ile evlendi. Bu evlilikten çocukları dünyaya geldi.",e:[["el-Emîn","Mekkeliler, emanetlerini ona bırakır, anlaşmazlıklarında ona güvenirdi. Doğruluğu yüzünden düşmanları bile ona bu lakabı verdi."],["Hacerülesved hakemliği","Kâbe yenilenirken Hacerülesved’i kimin yerine koyacağı konusunda kabileler kavgaya hazırlandı. Peygamberimiz taşı bir örtüye koyup her kabileden birinin tutmasını sağladı ve kan dökülmesini önledi."],["Hılfü’l-Fudûl","Gençliğinde mazlumları korumak için kurulan ahde katıldı. Sonraları bu cemiyetten övgüyle söz etti."]]},
+{id:"vahiy",t:"İlk Vahiy ve Davet",d:"610 · Hira Mağarası",x:"Kırk yaşına yaklaşırken Hira Mağarası’nda ibadet ve tefekkür ediyordu. Ramazan ayında Cebrail (a.s.) geldi ve ilk âyetler indi. Hz. Hatice, Hz. Ebû Bekir, Hz. Ali ve Zeyd ilk Müslümanlar arasındaydı. Davet önce gizli, üç yıl sonra açık yapıldı.",e:[["İlk âyetler: Oku!","“İkra” (Oku) emriyle Alak Suresi’nin ilk âyetleri indi. Peygamberimiz heyecanla eve döndü; Hz. Hatice onu teselli etti ve ilk iman eden o oldu."],["Safa Tepesi’nde açık davet","Peygamberimiz Safa Tepesi’ne çıkıp Mekkelileri çağırdı. “Size bu dağın ardında bir ordu var desem inanır mısınız?” diye sorunca “Evet, çünkü sen yalan söylemedin” dediler. Sonra tevhidi anlattı."]]},
+{id:"mekke",t:"Mekke’de Zorluklar",d:"613 – 621",x:"Müslümanlar Mekke’de ağır işkencelere uğradı. Bilal, Sümeyye, Yâsir ailesi gibi sahabiler çok eziyet gördü. Peygamberimiz sabır ve hikmetle davetine devam etti. Bu dönemde Habeşistan’a hicret ve üç yıl süren boykot yaşandı.",e:[["Habeşistan’a hicret","Bir grup Müslüman, adil bir hükümdar olan Necaşi’nin ülkesine sığındı. Necaşi, onları Kureyş’in baskısına karşı korudu."],["Boykot","Kureyş, Hâşimoğulları ile alışverişi ve evliliği yasakladı. Müslümanlar yaklaşık üç yıl Şi’b-i Ebî Tâlib’de açlık ve sıkıntı çekti."],["Hüzün Yılı","Aynı yıl içinde eşi Hz. Hatice ve amcası Ebû Tâlib vefat etti. Bu yıla “Senetü’l-Huzn” denir. Ardından Taif’e gitti, fakat orada taşlandı; yine de beddua etmedi."]]},
+{id:"hicret",t:"Miraç ve Hicret",d:"621 – 622",x:"Peygamberimiz, İsra ve Miraç mucizesiyle Mescid-i Haram’dan Mescid-i Aksa’ya, oradan göklere yükseltildi; beş vakit namaz bu vesileyle farz kılındı. Medineli Müslümanlarla yapılan Akabe biatlarının ardından Müslümanlar Medine’ye göç etti.",e:[["İsra ve Miraç","Bir gece Mekke’den Kudüs’e, oradan semalara yükseltildi. Allah ile görüşmesinde namaz hediye edildi. Bu olay ona verilen manevi bir teselli oldu."],["Sevr Mağarası","Kureyş suikast planlayınca Peygamberimiz Hz. Ebû Bekir ile gece yola çıktı. Üç gün Sevr Mağarası’nda saklandılar. Hz. Ali, onun yatağında yattı."],["Kuba ve Medine","Medine’ye gelirken Kuba’da ilk mescidi kurdu. Medineliler “Tala’al-bedru aleynâ” diyerek onu sevinçle karşıladı."]]},
+{id:"medine",t:"Medine Dönemi",d:"622 – 624",x:"Medine’de Mescid-i Nebevi yapıldı. Muhacirler ile Ensar arasında kardeşlik kuruldu. Müslümanlar, Yahudiler ve diğer topluluklar arasında Medine Vesikası yapıldı. İlk devlet düzeni ve toplum hayatı kuruldu.",e:[["Mescid-i Nebevi","Peygamberimiz mescidin yapımında kendisi de taş taşıdı. Mescid sadece ibadet yeri değil; öğrenme, danışma ve toplumsal hayatın merkeziydi."],["Muâhât (Kardeşlik)","Her muhacire bir ensarlı kardeş seçildi. Ensar, mallarını ve evlerini paylaştı. Tarihin en güzel yardımlaşma örneklerinden biri sayılır."],["Medine Vesikası","Farklı din ve kabilelerin hak ve sorumluluklarını belirleyen, ortak savunmayı düzenleyen ilk yazılı anlaşmalardan biridir."]]},
+{id:"bedir",t:"Bedir Savaşı",d:"624 · 17 Ramazan",x:"Müslümanlar ile Mekkeli müşrikler arasında yapılan ilk büyük savaştır. Sayıca çok az olan Müslümanlar zafer kazandı. Bu zafer, Müslümanların Arabistan’da güçlenmesini sağladı.",e:[["Bedir’e giden yol","Kureyş’in ticaret kervanı Şam’dan dönüyordu. Kervan kurtuldu ama Mekkeli ordu savaşmaya kararlıydı. Peygamberimiz sahabeye danıştı ve hepsi destek verdi."],["Güçler","Yaklaşık 313 Müslüman, yaklaşık 1000 müşrik ordusuyla karşılaştı. Müslümanların sadece birkaç atı ve az sayıda devesi vardı."],["Sonuç","Müslümanlar kesin bir zafer kazandı. Esirlere iyi davranıldı; okuma yazma bilenler, on kişiye okuma yazma öğreterek özgürlüklerini kazanabildi."]]},
+{id:"uhud",t:"Uhud Savaşı",d:"625 · Şevval",x:"Bedir’in öcünü almak isteyen Kureyş, yaklaşık 3000 kişilik ordu ile Medine’ye yürüdü. Müslümanlar yaklaşık 700 kişiyle Uhud Dağı’nın eteğinde karşılaştı. Savaş, çok önemli dersler bıraktı.",e:[["Savaşın başlangıcı","Peygamberimiz, Uhud’un arkasını korumak için 50 okçuyu Aynéyn Tepesi’ne yerleştirdi ve “Ne olursa olsun yerinizden ayrılmayın” dedi. İlk aşamada Müslümanlar üstün geldi."],["Okçuların yeri bırakması","Düşman geri çekilince okçuların çoğu ganimet için tepeyi terk etti. Halid bin Velid arkadan saldırdı ve savaşın seyri değişti."],["Kayıplar","Yaklaşık 70 sahabe şehit oldu; bunların arasında Peygamberimizin amcası Hz. Hamza ve Mus’ab bin Umeyr de vardı. Peygamberimiz de yaralandı."],["Uhud’un dersi","Peygamberimizin emrine uymanın önemi anlaşıldı. Kur’an, Müslümanları umutsuzluğa kapılmamaya çağırdı. Ertesi gün Müslümanlar düşmanı Hamrâülesed’e kadar takip etti."]]},
+{id:"hendek",t:"Hendek Savaşı",d:"627 · Medine",x:"Kureyş ve müttefikleri yaklaşık 10.000 kişilik büyük bir orduyla Medine’yi kuşattı. Müslümanlar, Selman-ı Fârisî’nin önerisiyle şehrin açık tarafına hendek kazdı. Kuşatma yaklaşık bir ay sürdü.",e:[["Hendek fikri","Selman-ı Fârisî, İran’da kullanılan bir savunma yöntemini önerdi. Araplar daha önce bu taktiği görmemişti. Peygamberimiz de hendek kazarak çalıştı."],["Kuşatma ve fırtına","Soğuk, açlık ve korku vardı. Düşman hendeği geçemedi. Sonunda şiddetli bir fırtına düşman çadırlarını söküp attı ve ordu dağılıp gitti."]]},
+{id:"hudeybiye",t:"Hudeybiye Barışı",d:"628",x:"Peygamberimiz, yaklaşık 1400 sahabi ile umre için Mekke’ye gitti. Kureyş buna izin vermedi. Karşılıklı müzakereler sonunda Hudeybiye Antlaşması yapıldı. Şartlar görünüşte Müslümanların aleyhineydi ama Kur’an bunu “apaçık bir fetih” olarak adlandırdı.",e:[["Rıdvan Biati","Hz. Osman’ın öldürüldüğü haberi yayılınca sahabe, bir ağacın altında Peygamberimize ölümüne bağlılık sözü verdi. Bu biat, Allah’ın rızasına vesile oldu."],["Antlaşma maddeleri","On yıllık ateşkes yapıldı. Müslümanlar o yıl umre yapmadan dönecek, ertesi yıl gelecekti. Barış ortamı sayesinde İslam hızla yayıldı; Hayber seferi ve krallara mektuplar bu dönemde oldu."]]},
+{id:"fetih",t:"Mekke’nin Fethi",d:"630 · Ramazan",x:"Kureyş’in antlaşmayı bozması üzerine Peygamberimiz yaklaşık 10.000 kişilik ordusuyla Mekke’ye yürüdü. Şehre neredeyse hiç kan dökülmeden girildi. Kâbe putlardan temizlendi.",e:[["Genel af","Yıllarca kendisine eziyet eden Mekkelilere “Bugün size kınama yoktur, gidin hepiniz serbestsiniz” dedi. Bu af, birçok kişinin gönlünü İslam’a ısındırdı."],["Kâbe’nin temizlenmesi","Kâbe’deki putlar kırıldı ve Bilal-i Habeşî Kâbe’nin üzerine çıkıp ezan okudu. Ardından Huneyn ve Taif seferleri yapıldı."]]},
+{id:"veda",t:"Veda Hutbesi ve Vefat",d:"632 · Medine",x:"Hicretin 10. yılında Peygamberimiz Veda Haccı’nı yaptı ve Arafat’ta tüm insanlığa seslendi. Birkaç ay sonra, Rebiülevvel ayında 63 yaşında vefat etti. Hz. Aişe’nin odasına defnedildi; bugün Mescid-i Nebevi’nin içindedir.",e:[["Veda Hutbesi","İnsanların eşitliği, can ve mal dokunulmazlığı, kadınlara iyi davranma ve Kur’an ile sünnete sarılma önemini anlattı. “Bu hutbeyi burada olanlar olmayanlara ulaştırsın” dedi."],["Vefatı","Kısa süren bir hastalıktan sonra vefat etti. Hz. Ebû Bekir, Müslümanlara şu sözü hatırlattı: “Muhammed’e tapanlar bilsin ki o öldü; Allah’a tapanlar bilsin ki O daima diridir.”"]]}
+];
+const nav=document.getElementById('nav'),app=document.getElementById('app');
+nav.innerHTML=P.map((p,i)=>`<a href="#${p.id}" data-id="${p.id}">${i+1}. ${p.t.split(' ')[0]}</a>`).join('');
+function render(){
+ const id=(location.hash||'#anasayfa').slice(1);
+ let i=P.findIndex(p=>p.id===id);if(i<0)i=0;const p=P[i];
+ nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.id===p.id));
+ let h=`<h2>${p.t}</h2><div class="date">${p.d}</div><div class="card">${p.x}</div>`;
+ if(i===0)h+=`<div class="grid">${P.slice(1).map((q,k)=>`<a href="#${q.id}"><span>${k+2}. sayfa</span>${q.t}</a>`).join('')}</div>`;
+ else{h+=`<p style="color:var(--mut);margin:18px 0 0">👇 Bir olaya dokunun:</p><div class="btns">${p.e.map((e,k)=>`<button class="ev" data-k="${k}">${e[0]}</button>`).join('')}</div><div id="cl"></div>`;}
+ h+=`<div class="pager">${i>0?`<a href="#${P[i-1].id}">← ${P[i-1].t}</a>`:'<span></span>'}${i<P.length-1?`<a href="#${P[i+1].id}">${P[i+1].t} →</a>`:''}</div>`;
+ app.innerHTML=h;window.scrollTo(0,0);
+ app.querySelectorAll('.ev').forEach(b=>b.onclick=()=>{
+  const on=b.classList.contains('on');
+  app.querySelectorAll('.ev').forEach(x=>x.classList.remove('on'));
+  const c=document.getElementById('cl');
+  if(on){c.innerHTML='';return}
+  b.classList.add('on');const e=p.e[b.dataset.k];
+  c.innerHTML=`<div class="cloud"><b>${e[0]}</b>${e[1]}</div>`;
+ });
+}
+addEventListener('hashchange',render);render();
+</script>
+</body>
+</html>
